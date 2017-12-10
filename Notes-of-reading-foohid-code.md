@@ -1,5 +1,5 @@
-Learning a little about OSX IOKit seems interesting.
-Take some notes here incase I forget everything after a few days.
+Learning a little about OSX kernel and IOKit seems interesting.
+Took some notes here incase I forget everything after a few days.
 
 ### foohid
 Defines the driver, inherit from the IOService, implement the init, free, start, stop of the IOService.
